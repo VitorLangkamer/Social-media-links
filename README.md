@@ -132,7 +132,6 @@ transform: translate(50px, 0) rotate(45deg);  /* move DEPOIS roda */
 ## 🙏 Agradecimentos
 
 - **Frontend Mentor** - Pelos desafios progressivos e bem estruturados
-- **Claude** - Por me ensinar os conceitos ao invés de só dar código pronto
 
 ## 👨‍💻 Autor
 
